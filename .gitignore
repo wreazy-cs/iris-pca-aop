@@ -1,0 +1,21 @@
+# Maven derleme çıktıları
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Program çalışınca oluşan dosyalar
+logs/
+output/
+
+# IDE dosyaları
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
